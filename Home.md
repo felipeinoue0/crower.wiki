@@ -1,8 +1,8 @@
 Welcome to the crower wiki!
 
-How to install: [Link](https://github.com/fiwon123/crower/wiki/How-to-Install)
+How to Install: [Link](https://github.com/fiwon123/crower/wiki/How-to-Install)
 
-How to use: [Link](https://github.com/fiwon123/crower/wiki/How-to-Use)
+How to Use: [Link](https://github.com/fiwon123/crower/wiki/How-to-Use)
 
 
 You can contribute in diverse manners:
