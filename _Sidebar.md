@@ -9,4 +9,4 @@
 - [How to Contribute](https://github.com/fiwon123/crower/wiki/How-to-Contribute)
 
 # Documentation
--
+- [How to Start](https://github.com/fiwon123/crower/wiki/Documentation)
