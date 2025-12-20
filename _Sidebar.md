@@ -1,4 +1,4 @@
-[Home](https://github.com/fiwon123/crower/wiki/Crower)
+[Home](https://github.com/fiwon123/crower/wiki/home)
 
 # Project
 - [How to Install](https://github.com/fiwon123/crower/wiki/How-to-Install)
