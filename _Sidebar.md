@@ -1,12 +1,12 @@
 [Home](https://github.com/fiwon123/crower/wiki)
 
-Project
+# Project
 - [How to Install](https://github.com/fiwon123/crower/wiki/How-to-Install)
 - [How to Use](https://github.com/fiwon123/crower/wiki/How-to-Use)
 -
 
-Contributing
+# Contributing
 -
 
-Documentation
+# Documentation
 -
