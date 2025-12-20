@@ -1,1 +1,2 @@
-© 2025 Felipe Inoue | MIT License | https://opensource.org/licenses/MIT
+© 2025 Felipe Inoue
+Licensed under MIT
