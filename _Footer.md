@@ -1,2 +1,1 @@
-© 2025 Felipe Inoue
-Licensed under MIT
+© 2025 Felipe Inoue | Licensed under MIT
