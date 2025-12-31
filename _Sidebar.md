@@ -10,7 +10,7 @@
     <li><a href="https://github.com/fiwon123/crower/wiki/create">create</a></li>
     <li><a href="https://github.com/fiwon123/crower/wiki/delete">delete</a></li>
     <li><a href="https://github.com/fiwon123/crower/wiki/extract">extract</a></li>
-    <li>list</li>
+    <li><a hread="https://github.com/fiwon123/crower/wiki/list">list</a></li>
     <li>move</li>
     <li>open</li>
     <li>reset</li>
