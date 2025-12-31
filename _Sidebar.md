@@ -3,7 +3,22 @@
 # Project
 - [How to Install](https://github.com/fiwon123/crower/wiki/How-to-Install)
 - [How to Use](https://github.com/fiwon123/crower/wiki/How-to-Use)
-- [Commands](https://github.com/fiwon123/crower/wiki/Commannds)
+<details>
+  <summary>Commands</summary>
+  <ul>
+    <li>copy</li>
+    <li>create</li>
+    <li>delete</li>
+    <li>extract</li>
+    <li>list</li>
+    <li>move</li>
+    <li>open</li>
+    <li>reset</li>
+    <li>revert</li>
+    <li>search</li>
+    <li>update</li>
+  </ul>
+</details>
 
 # Contributing
 - [How to Contribute](https://github.com/fiwon123/crower/wiki/How-to-Contribute)
