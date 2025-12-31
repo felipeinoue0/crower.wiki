@@ -13,6 +13,6 @@ you can use available flags to modify before create command:
 ## Examples: 
 
     crower create
-    crower create com1 "'echo com1'"
+    crower create test "'echo test'"
     crower create --file "C:\Users\Test\Desktop\Test\new_file.txt"
     crower create --folder "C:\Users\Test\Desktop\Test\new_folder"
