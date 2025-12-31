@@ -16,7 +16,7 @@
     <li><a href="https://github.com/fiwon123/crower/wiki/reset">reset</a></li>
     <li><a href="https://github.com/fiwon123/crower/wiki/revert">revert</a></li>
     <li><a href="https://github.com/fiwon123/crower/wiki/search">search</a></li>
-    <li>update</li>
+    <li><a href="https://github.com/fiwon123/crower/wiki/update">update</a></li>
   </ul>
 </details>
 
