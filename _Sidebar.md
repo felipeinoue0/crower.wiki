@@ -8,7 +8,7 @@
   <ul>
     <li><a href="https://github.com/fiwon123/crower/wiki/copy">copy</a></li>
     <li><a href="https://github.com/fiwon123/crower/wiki/create">create</a></li>
-    <li>delete</li>
+    <li><a href="https://github.com/fiwon123/crower/wiki/delete">delete</a></li>
     <li>extract</li>
     <li>list</li>
     <li>move</li>
