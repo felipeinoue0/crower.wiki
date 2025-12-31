@@ -7,7 +7,7 @@
   <summary>Commands</summary>
   <ul>
     <li>copy</li>
-    <li>create</li>
+    <li>[create](https://github.com/fiwon123/crower/wiki/create)</li>
     <li>delete</li>
     <li>extract</li>
     <li>list</li>
