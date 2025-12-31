@@ -10,6 +10,7 @@ you can use available flags to modify before delete command:
     crower delete --alias t,tt
 
 Example:
+
 	crower delete
 	crower delete com1"
 	crower delete --file "C:\Users\Test\Desktop\Test\new_file.txt"
