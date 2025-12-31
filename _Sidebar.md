@@ -6,7 +6,7 @@
 <details>
   <summary>Commands</summary>
   <ul>
-    <li>copy</li>
+    <li><a href="https://github.com/fiwon123/crower/wiki/copy">copy</a></li>
     <li><a href="https://github.com/fiwon123/crower/wiki/create">create</a></li>
     <li>delete</li>
     <li>extract</li>
