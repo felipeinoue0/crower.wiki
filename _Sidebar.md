@@ -13,7 +13,7 @@
     <li><a href="https://github.com/fiwon123/crower/wiki/list">list</a></li>
     <li><a href="https://github.com/fiwon123/crower/wiki/move">move</a></li>
     <li><a href="https://github.com/fiwon123/crower/wiki/open">open</a></li>
-    <li>reset</li>
+    <li><a href="https://github.com/fiwon123/crower/wiki/reset">reset</a></li>
     <li>revert</li>
     <li>search</li>
     <li>update</li>
