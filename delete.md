@@ -11,7 +11,7 @@ you can use available flags to modify before delete command:
 
 Example:
 
-	crower delete
-	crower delete com1"
-	crower delete --file "C:\Users\Test\Desktop\Test\new_file.txt"
-	crower delete --folder "C:\Users\Test\Desktop\Test\new_folder"
+    crower delete
+    crower delete com1"
+    crower delete --file "C:\Users\Test\Desktop\Test\new_file.txt"
+    crower delete --folder "C:\Users\Test\Desktop\Test\new_folder"
