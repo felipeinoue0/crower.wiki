@@ -1,0 +1,12 @@
+Here all available commands available to use:
+- copy
+- create
+- delete
+- extract
+- list
+- move
+- open
+- reset
+- revert
+- search
+- update
