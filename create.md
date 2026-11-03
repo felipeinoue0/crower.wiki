@@ -1,18 +1,48 @@
-create a command, file or folder
+# ➕ `create`
 
-you can use interactive input:
+**Create a command, a file, a folder, or a script.**
 
-    crower create
+```bash
+crower create [name] [exec] [flags]
+```
 
-you can use available flags to modify before create command:
+## 🚩 Flags
 
-    crower create --name test
-    crower create --alias t,tt
-    crower create --exec "echo aaaaa"
+| Flag | Effect |
+| --- | --- |
+| `-a`, `--alias` | Aliases, comma-separated (`--alias 'a1,a2'`) |
+| `-f`, `--file` | Treat the arguments as file paths |
+| `-o`, `--folder` | Treat the arguments as folder paths |
+| `--execute` | Create from the last executed command |
+| `-p`, `--process` | Create from a process name or pid |
+| `--script` | Create a helper script for a complex command |
+| `--syspath` | Create a `PATH` entry |
+| `--system` | Create a system variable |
 
-## Examples: 
+## 💡 Examples
 
-    crower create
-    crower create test "'echo test'"
-    crower create --file "C:\Users\Test\Desktop\Test\new_file.txt"
-    crower create --folder "C:\Users\Test\Desktop\Test\new_folder"
+```bash
+# Interactive: asks for name, command and aliases
+crower create
+
+# Name + command
+crower create deploy "ssh user@server 'cd /app && git pull'"
+
+# With aliases
+crower create backup -a bkp,bk "tar -czf ~/b.tgz ~/data"
+
+# Files and folders
+crower create --file notes.md todo.txt
+crower create --folder tmp logs
+
+# Turn the command you just ran into a shortcut
+crower create --execute
+```
+
+> [!TIP]
+> Quote the command as one argument. `crower create greet "echo hi"` stores
+> `echo hi`; without quotes it sees three words.
+
+## 🔗 Related
+
+[`update`](update) · [`execute`](execute) · [`delete`](delete) · **[📖 Commands](How-to-Use)**

@@ -1,13 +1,25 @@
-copy file or folder to other place
+# 📄 `copy`
 
-copy files to output folder:
+**Copy one or more files or folders to a destination.**
 
-    crower/cr copy "FILE_PATH" "OUTPUT_FOLDER_PATH"
+```bash
+crower copy <source...> <destination>
+```
 
-copy folder to output folder:
+## 💡 Examples
 
-    crower/cr copy "FOLDER_PATH" "OUTPUT_FOLDER_PATH"
+```bash
+crower copy file.txt ~/out/                 # one file
+crower copy a.txt b.txt ~/out/              # several at once
+crower copy ~/projects/demo ~/backup/       # a folder
+```
 
-## Examples:
-    crower copy --file "C:\Users\Test\Desktop\Test\file.txt" "C:\Users\Test\Desktop\Test\Out"
-    crower copy --folder "C:\Users\Test\Desktop\Test\Folder\" "C:\Users\Test\Desktop\Test\Out"
+The last argument is always the destination; everything before it is a source.
+
+> [!NOTE]
+> A copy is an operation like any other: it appears in
+> [`list -i`](list) and can be undone with [`revert`](revert).
+
+## 🔗 Related
+
+[`move`](move) · [`delete`](delete) · [`extract`](extract) · **[📖 Commands](How-to-Use)**

@@ -1,27 +1,43 @@
-[Home](https://github.com/fiwon123/crower/wiki/home)
+<a href="Home"><img src="https://img.shields.io/badge/🐦_crower-Home-4C8BF5?style=for-the-badge" alt="Home"></a>
 
-# Project
-- [How to Install](https://github.com/fiwon123/crower/wiki/How-to-Install)
-- [How to Use](https://github.com/fiwon123/crower/wiki/How-to-Use)
-<details>
-  <summary>Commands</summary>
-  <ul>
-    <li><a href="https://github.com/fiwon123/crower/wiki/copy">copy</a></li>
-    <li><a href="https://github.com/fiwon123/crower/wiki/create">create</a></li>
-    <li><a href="https://github.com/fiwon123/crower/wiki/delete">delete</a></li>
-    <li><a href="https://github.com/fiwon123/crower/wiki/extract">extract</a></li>
-    <li><a href="https://github.com/fiwon123/crower/wiki/list">list</a></li>
-    <li><a href="https://github.com/fiwon123/crower/wiki/move">move</a></li>
-    <li><a href="https://github.com/fiwon123/crower/wiki/open">open</a></li>
-    <li><a href="https://github.com/fiwon123/crower/wiki/reset">reset</a></li>
-    <li><a href="https://github.com/fiwon123/crower/wiki/revert">revert</a></li>
-    <li><a href="https://github.com/fiwon123/crower/wiki/search">search</a></li>
-    <li><a href="https://github.com/fiwon123/crower/wiki/update">update</a></li>
-  </ul>
-</details>
+### 🚀 Get going
+- [📦 Installation](How-to-Install)
+- [⚡ Quick start](Quick-Start)
+- [📖 Command reference](How-to-Use)
 
-# Contributing
-- [How to Contribute](https://github.com/fiwon123/crower/wiki/How-to-Contribute)
+### 🍳 Do things
+- [Recipes](Recipes)
+- [🧩 Scripting](Scripting)
+- [🤝 Sharing](Sharing)
+- [⚙️ Configuration](Configuration)
 
-# Documentation
-- [How to Start](https://github.com/fiwon123/crower/wiki/Documentation)
+### 📖 Commands
+- [create](create)
+- [update](update)
+- [delete](delete)
+- [list](list)
+- [execute](execute)
+- [open](open)
+- [copy](copy)
+- [move](move)
+- [search](search)
+- [extract](extract)
+- [revert](revert)
+- [restore](restore)
+- [reset](reset)
+- [share / export / import](share)
+- [gui / desktop](gui)
+
+### 🛠️ Project
+- [Development](Development)
+- [🚑 Troubleshooting](Troubleshooting)
+- [🧪 Verifying claims](Verifying-claims)
+- [🤝 Contributing](How-to-Contribute)
+
+---
+
+<sub>
+<a href="https://github.com/fiwon123/crower/releases">⬇️ Releases</a> ·
+<a href="https://github.com/fiwon123/crower/issues">🐛 Issues</a> ·
+<a href="https://github.com/users/fiwon123/projects/5">🎯 Roadmap</a>
+</sub>

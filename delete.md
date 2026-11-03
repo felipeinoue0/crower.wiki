@@ -1,17 +1,38 @@
-delete command, file or folder
+# 🗑️ `delete`
 
-you can use interactive input:
+**Delete a command, a file, a folder, or a history entry.**
 
-    crower delete
+```bash
+crower delete [command] [flags]
+```
 
-you can use available flags to modify before delete command:
+## 🚩 Flags
 
-    crower delete --name test
-    crower delete --alias t,tt
+| Flag | Effect |
+| --- | --- |
+| `-f`, `--file` | Treat the arguments as file paths |
+| `-o`, `--folder` | Treat the arguments as folder paths |
+| `-c`, `--create` | Delete the most recent `create` |
+| `-u`, `--update` | Delete the most recent `update` |
+| `-x`, `--execute` | Delete the most recent `execute` |
+| `--history` | Delete a history entry **and** its linked backup |
+| `--syspath` | Delete a `PATH` entry |
+| `--system` | Delete a system variable |
 
-Example:
+## 💡 Examples
 
-    crower delete
-    crower delete test
-    crower delete --file "C:\Users\Test\Desktop\Test\new_file.txt"
-    crower delete --folder "C:\Users\Test\Desktop\Test\new_folder"
+```bash
+crower delete                    # interactive
+crower delete deploy             # by name or alias
+crower delete --file old.log
+crower delete --folder tmp build
+crower delete --history          # one history entry, with its snapshot
+```
+
+> [!TIP]
+> A delete is reversible: [`revert`](revert) restores the previous state, and
+> [`restore`](restore) brings back a command you removed.
+
+## 🔗 Related
+
+[`revert`](revert) · [`restore`](restore) · [`reset`](reset) · **[📖 Commands](How-to-Use)**

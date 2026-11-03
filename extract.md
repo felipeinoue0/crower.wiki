@@ -1,18 +1,30 @@
-extract compressed files (.zip, .tar, .tar.gz, .7z, .rar...)
+# 🗜️ `extract`
 
-extract all content to the current folder:
+**Unpack archives — `.zip`, `.tar`, `.tar.gz`, `.7z`, `.rar`, …**
 
-    'crower/cr extract "FILE_PATH"'
+```bash
+crower extract <archive...> [flags]
+```
 
-You can specify out to change output folder: 
+## 🚩 Flags
 
-    'crower/cr extract "COMPRESSED_FILE_PATH" --out/-o "OUTPUT_FOLDER_PATH"'
+| Flag | Effect |
+| --- | --- |
+| `-o`, `--out` | Output folder (default: the current one) |
 
-If you have more than 1 compressed file to extract you can put * as the name file.
+## 💡 Examples
 
-Examples:
+```bash
+crower extract files.zip
+crower extract files.zip -o ~/out/
+crower extract "downloads/*.zip"            # several at once
+crower extract "downloads/*.zip" -o ~/out/
+```
 
-    crower extract "C:\Users\Test\Desktop\Test\files.zip"
-    crower extract "C:\Users\Test\Desktop\Test\files.zip" -o "C:\Users\Test\Desktop\Out\"
-    crower extract "C:\Users\Test\Desktop\Test\*.zip"
-    crower extract "C:\Users\Test\Desktop\Test\*.zip" -o "C:\Users\Test\Desktop\Out\"
+> [!TIP]
+> A quoted glob is expanded by crower, so `"*.zip"` works where your shell would
+> otherwise error on an unmatched pattern.
+
+## 🔗 Related
+
+[`create`](create) · [`copy`](copy) · [🚑 Troubleshooting](Troubleshooting) · **[📖 Commands](How-to-Use)**
